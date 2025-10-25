@@ -1,0 +1,9 @@
+flask
+flask-cors
+groq
+ccxt
+ta
+pandas
+python-dotenv
+schedule
+requests 

@@ -1,0 +1,11 @@
+flask==2.3.3
+flask-cors==4.0.0
+groq==0.4.2
+ccxt==4.1.77
+ta==0.10.2
+pandas==2.0.3
+numpy==1.24.3
+python-dotenv==1.0.0
+schedule==1.2.0
+requests==2.31.0
+gunicorn==21.2.0 
